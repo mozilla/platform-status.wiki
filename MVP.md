@@ -4,8 +4,9 @@ The platform feature status board is a highly visible offline-first reference ap
 
 # Users
 
-- **Web developers**: Learn about Mozilla's platform roadmap and standardization efforts.
-- **Platform/WebAPI team**: Maintain standards and roadmap status in one place.
+**Web developers**: Learn about Mozilla's platform roadmap and standardization efforts.
+
+**Platform/WebAPI team**: Maintain standards and roadmap status in one place.
 
 # Themes/Use Cases
 
@@ -23,25 +24,26 @@ The platform feature status board is a highly visible offline-first reference ap
 
 **Searchable** *(Research)*: As a user I want to search specific features
 
-*TBD …•
+*TBD …*
 
 ## Dependencies
 
-- Mozilla's **WebAPI** and **Platform** team & community will update the data as features evolve.
+- Mozilla's **WebAPI** and **Platform** team & community will need to update the data as features evolve.
 - **TBD**: Define process to maintain this with constantly moving standards, bugs and implementation
   - Update in sync with [Release Notes](https://www.mozilla.org/en-US/firefox/releases/)
+  - Sync with Trello's Platform tracking
 
-*TBD …•
+*TBD …*
 
 ## Roadmap data
 
 - References/Links
   - Proposal/Spec
+  - Tracking bug
   - MDN
-  - Announcement/Hacks
+  - Announcement/Hacks blog
   - Standards Mailing list
   - Mozilla Developer Mailing list
-  - Tracking bug
 - Status
   - *Standardization*: No Public Discussion, Working Draft, Editor's Draft, Established Standard
   - *Implementation (per platform/browser)*: No Public Signals, Not Currently Planned, Under Consideration, In Development, Shipped since X (Unprefixed since Y)
