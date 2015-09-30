@@ -4,13 +4,8 @@ The platform feature status board is a highly visible offline-first reference ap
 
 # Users
 
-## Web developers
-
-Learn about Mozilla's platform roadmap and standardization efforts.
-
-## Platform/WebAPI team
-
-Maintain standards and roadmap status in one place.
+- **Web developers**: Learn about Mozilla's platform roadmap and standardization efforts.
+- **Platform/WebAPI team**: Maintain standards and roadmap status in one place.
 
 # Themes/Use Cases
 
