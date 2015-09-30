@@ -28,9 +28,15 @@ Maintain standards and roadmap status in one place.
 
 **Searchable** *(Research)*: As a user I want to search specific features
 
+*TBD …•
+
 ## Dependencies
 
 - Mozilla's **WebAPI** and **Platform** team & community will update the data as features evolve.
+- **TBD**: Define process to maintain this with constantly moving standards, bugs and implementation
+  - Update in sync with [Release Notes](https://www.mozilla.org/en-US/firefox/releases/)
+
+*TBD …•
 
 ## Roadmap data
 
