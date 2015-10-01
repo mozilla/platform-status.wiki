@@ -1,14 +1,14 @@
-# Summary
+## Summary
 
 The platform feature status board is a highly visible offline-first reference app that serves Web Developers as a hub to look up the status of proposed to implemented web features. The data will be maintained on Github by the Platform and WebAPI team.
 
-# Users
+## Users
 
 **Web developers**: Learn about Mozilla's platform roadmap and standardization efforts.
 
 **Platform/WebAPI team**: Maintain standards and roadmap status in one place.
 
-# Themes/Use Cases
+## Themes/Use Cases
 
 **Browse**: About users informing themselves about the platform status.
 
@@ -16,26 +16,41 @@ The platform feature status board is a highly visible offline-first reference ap
 
 **Maintain**: Covers Mozillians keeping the roadmap updated.
 
-# Epics/User Stories
+## Epics/User Stories
 
-**Offline-first** *(Research)*: As a user I want to access the feature list even when I am offline.
+**Offline-first** *(Browse)*: As a user I want to access the feature list even when I am offline.
 
-**Mobile-first** *(Research)*: As a user I want to access the board on my various devices to look up status (Responsive for mobile/tablet/desktop, touch/keyboard)
+**Mobile-first** *(Browse)*: As a user I want to access the board on my various devices to look up status (Responsive for mobile/tablet/desktop display, mouse/keyboard/touch input).
 
-**Searchable** *(Research)*: As a user I want to search specific features
+**Searchable** *(Browse)*: As a user I want to search specific features.
+
+**Linkable** *(Browse)*: As a user I want to share a link to a specific feature.
+
+**Read more** *(Browse)*: As a user I want to read more about a feature with links to the spec, announcements and documentation.
+
+**Compatibility** *(Browse)*: As a user I want to see the standardization involvement/opinion and implementation status for other browsers/platforms.
+
+**Follow progress** *(Browse/Participate)*: As a user I want links to bug trackers and mailing lists to follow/participate in the discussion and development.
 
 *TBD …*
 
-## Dependencies
+### Dependencies
 
 - Mozilla's **WebAPI** and **Platform** team & community will need to update the data as features evolve.
 - **TBD**: Define process to maintain this with constantly moving standards, bugs and implementation
-  - Update in sync with [Release Notes](https://www.mozilla.org/en-US/firefox/releases/)
-  - Sync with Trello's Platform tracking
+  - Update data in sync with [Release Notes](https://www.mozilla.org/en-US/firefox/releases/)
+  - **Are We Tracking It Yet (Health Check)**
+    - Verify/Sync roadmap data against
+      - Sync with Trello's Platform tracking
+      - Tracking bug
+      - MDN compatibility tables
+      - Microsoft/Chrome/Safari data
 
-*TBD …*
+**TBDiscussed**
 
-## Roadmap data
+### Roadmap data
+
+Each feature is defined by
 
 - References/Links
   - Proposal/Spec
@@ -44,13 +59,23 @@ The platform feature status board is a highly visible offline-first reference ap
   - Announcement/Hacks blog
   - Standards Mailing list
   - Mozilla Developer Mailing list
+  - Preffed off
 - Status
   - *Standardization*: No Public Discussion, Working Draft, Editor's Draft, Established Standard
-  - *Implementation (per platform/browser)*: No Public Signals, Not Currently Planned, Under Consideration, In Development, Shipped since X (Unprefixed since Y)
+  - *Implementation (per platform/browser)*: No Public Signals, Not Currently Planned, Under Consideration, In Development, Shipped since X (Un-prefixed since Y, Un-preffed since Z)
 
-# References
+**TBDiscussed**: Data storage options
+- JSON
+   - Example: [MicrosoftEdge/Status](https://github.com/MicrosoftEdge/Status/blob/production/app/static/ie-status.json)
+  - Hard to maintain without an additional tool
+  - No good history of commits per feature
+- Markdown with YAML Front Matter for meta data
+  - One file per feature can be categorized in folders
+  - File might end up containing more meta data than content (title, summary)
 
-## Prior Art
+## References
+
+### Prior Art
 
 - [Chrome Platform Status](https://www.chromestatus.com/features)
   - [FAQ](https://docs.google.com/document/d/1jrSlM4Yhae7XCJ8BuasWx71CvDEMMbSKbXwx7hoh1Co/edit?pli=1)
@@ -60,3 +85,6 @@ The platform feature status board is a highly visible offline-first reference ap
   - [Announcement](http://blogs.msdn.com/b/ie/archive/2014/05/27/launching-status-modern-ie-amp-internet-explorer-platform-priorities.aspx)
   - [Github](https://github.com/MicrosoftEdge/Status/)
 - [WebKit Web Platform Status](https://www.webkit.org/status.html)
+
+
+[1]:
