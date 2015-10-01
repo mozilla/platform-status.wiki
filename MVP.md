@@ -2,6 +2,10 @@
 
 The platform feature status board is a highly visible offline-first reference app that serves Web Developers as a hub to look up the status of proposed to implemented web features. The data will be maintained on Github by the Platform and WebAPI team.
 
+## Why
+
+Similar projects like [Can I use](http://caniuse.com/), [MDN Compatibility Tables](https://developer.mozilla.org/en-US/docs/MDN/Contribute/Structures/Compatibility_tables) focus only on shipping status and not standardization status. Each browser's status page has naturally more details about it's own APIs.
+
 ## Users
 
 **Web developers**: Learn about Mozilla's platform roadmap and standardization efforts.
@@ -61,8 +65,14 @@ Each feature is defined by
   - Mozilla Developer Mailing list
   - Preffed off
 - Status
-  - *Standardization*: No Public Discussion, Working Draft, Editor's Draft, Established Standard
-  - *Implementation (per platform/browser)*: No Public Signals, Not Currently Planned, Under Consideration, In Development, Shipped since X (Un-prefixed since Y, Un-preffed since Z)
+  - *Standardization*: `No Public Discussion`, `Working Draft`, `Editor's Draft`, `Established Standard`
+  - *Implementation (per platform/browser)*: `No Public Signals`, `Not Currently Planned`, `Under Consideration`, `In Development`, `Shipped since X` (`Un-prefixed since Y`/`Un-preffed-off since Z`)
+
+**TBDiscussed**: Flat vs depth (features can have another feature as parent feature, `ES6` > [`Classes`, `…`] [Example Webkit](https://www.webkit.org/status.html#specification-ES6))
+- Tree allows splitting up complex specs like `ServiceWorker`
+- Chrome's guidelines for adding a new feature (doesn't track the parent relationship):
+  > Would this feature ship in isolation from the other features in the spec?
+  > Would we mention this feature in isolation in a Chromium blog post feature update post (eg the posts for 26, 25, 24)?
 
 **TBDiscussed**: Data storage options
 - JSON
@@ -75,8 +85,12 @@ Each feature is defined by
 
 ## References
 
-### Prior Art
+### See Also/Prior Art
 
+- [MDN Compatibility Tables](https://developer.mozilla.org/en-US/docs/MDN/Contribute/Structures/Compatibility_tables)
+  - [Project Development](https://wiki.mozilla.org/MDN/Projects/Development/CompatibilityTables)
+- [Can I Use](http://caniuse.com/)
+  - [Data on Github](https://github.com/Fyrd/caniuse)
 - [Chrome Platform Status](https://www.chromestatus.com/features)
   - [FAQ](https://docs.google.com/document/d/1jrSlM4Yhae7XCJ8BuasWx71CvDEMMbSKbXwx7hoh1Co/edit?pli=1)
   - [Announcement](https://groups.google.com/a/chromium.org/d/topic/chromium-dev/E6lCV7diafU/discussion)
