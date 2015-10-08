@@ -6,9 +6,14 @@ The platform feature status board is a highly visible offline-first reference ap
 
 Similar projects like [Can I use](http://caniuse.com/), [MDN Compatibility Tables](https://developer.mozilla.org/en-US/docs/MDN/Contribute/Structures/Compatibility_tables) focus only on shipping status and not standardization status. Each browser's status page has naturally more details about it's own APIs.
 
+Make it simpler for more casual browsing and easy high-level overview but also diving deep.
+
 ## Users
 
 **Web developers**: Learn about Mozilla's platform roadmap and standardization efforts.
+
+- Casual browser that just want to see cross-browser status
+- Experienced developers that want more details
 
 **Platform/WebAPI team**: Maintain standards and roadmap status in one place.
 
@@ -26,31 +31,37 @@ Similar projects like [Can I use](http://caniuse.com/), [MDN Compatibility Table
 
 **Mobile-first** *(Browse)*: As a user I want to access the board on my various devices to look up status (Responsive for mobile/tablet/desktop display, mouse/keyboard/touch input).
 
-**Searchable** *(Browse)*: As a user I want to search specific features.
+**Find a single feature** *(Browse)*: As a user I want to search specific features.
 
-**Linkable** *(Browse)*: As a user I want to share a link to a specific feature.
+**Browse by release (P2)** *(Browse)*: As a user I want see new features by browser version.
 
-**Read more** *(Browse)*: As a user I want to read more about a feature with links to the spec, announcements and documentation.
+**Hot Features (P2)** *(Browse)*: As a user I want see which features are hot.
+
+**Linkable** *(Browse)*: As a user I want to share a link to a specific feature and find it in a search engine.
+
+**Read more** *(Browse)*: As a user I want to read more about a feature with links to the spec, announcements and documentation, caniuse and other browser feature status pages.
 
 **Compatibility** *(Browse)*: As a user I want to see the standardization involvement/opinion and implementation status for other browsers/platforms.
 
 **Follow progress** *(Browse/Participate)*: As a user I want links to bug trackers and mailing lists to follow/participate in the discussion and development.
 
-*TBD …*
+**Health Check (P2)** *(Maintain)*: As a maintainer I want to see which features need attention (see *Health Check*).
 
 ### Dependencies
 
 - Mozilla's **WebAPI** and **Platform** team & community will need to update the data as features evolve.
-- **TBD**: Define process to maintain this with constantly moving standards, bugs and implementation
-  - Update data in sync with [Release Notes](https://www.mozilla.org/en-US/firefox/releases/)
-  - **Are We Tracking It Yet (Health Check)**
-    - Verify/Sync roadmap data against
-      - Sync with Trello's Platform tracking
-      - Tracking bug
-      - MDN compatibility tables
-      - Microsoft/Chrome/Safari data
 
-**TBDiscussed**
+#### Health Check
+
+Define process to maintain this with constantly moving standards, bugs and implementation
+
+- Update data in sync with [Release Notes](https://www.mozilla.org/en-US/firefox/releases/)
+- Sources, verify/Sync roadmap data against:
+  - Sync with Trello's Platform tracking
+  - Tracking bug
+  - MDN compatibility tables
+  - CanIUse
+  - Microsoft/Chrome/Safari data
 
 ### Roadmap data
 
@@ -63,22 +74,17 @@ Each feature is defined by
   - Announcement/Hacks blog
   - Standards Mailing list
   - Mozilla Developer Mailing list
-  - Preffed off
 - Status
   - *Standardization*: `No Public Discussion`, `Working Draft`, `Editor's Draft`, `Established Standard`
-  - *Implementation (per platform/browser)*: `No Public Signals`, `Not Currently Planned`, `Under Consideration`, `In Development`, `Shipped since X` (`Un-prefixed since Y`/`Un-preffed-off since Z`)
+  - *Enthusiasm/Implementation (per platform/browser)*: `No Public Signals`, `Not Currently Planned`, `Under Consideration`, `In Development`, `Shipped since X` (`Un-prefixed since Y`/`Un-preffed-off since Z`)
 
-**TBDiscussed**: Flat vs depth (features can have another feature as parent feature, `ES6` > [`Classes`, `…`] [Example Webkit](https://www.webkit.org/status.html#specification-ES6))
+**Depth**: 1-level depth (features can have another feature as parent feature, `ES6` > [`Classes`, `…`] [Example Webkit](https://www.webkit.org/status.html#specification-ES6))
 - Tree allows splitting up complex specs like `ServiceWorker`
 - Chrome's guidelines for adding a new feature (doesn't track the parent relationship):
   > Would this feature ship in isolation from the other features in the spec?
   > Would we mention this feature in isolation in a Chromium blog post feature update post (eg the posts for 26, 25, 24)?
 
-**TBDiscussed**: Data storage options
-- JSON
-   - Example: [MicrosoftEdge/Status](https://github.com/MicrosoftEdge/Status/blob/production/app/static/ie-status.json)
-  - Hard to maintain without an additional tool
-  - No good history of commits per feature
+**Decided**: Data storage
 - Markdown with YAML Front Matter for meta data
   - One file per feature can be categorized in folders
   - File might end up containing more meta data than content (title, summary)
@@ -99,6 +105,3 @@ Each feature is defined by
   - [Announcement](http://blogs.msdn.com/b/ie/archive/2014/05/27/launching-status-modern-ie-amp-internet-explorer-platform-priorities.aspx)
   - [Github](https://github.com/MicrosoftEdge/Status/)
 - [WebKit Web Platform Status](https://www.webkit.org/status.html)
-
-
-[1]:
