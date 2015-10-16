@@ -27,6 +27,8 @@ Make it simpler for more casual browsing and easy high-level overview but also d
 
 ## Epics/User Stories
 
+### v1
+
 **Offline-first** *(Browse)*: As a user I want to access the feature list even when I am offline.
 
 **Mobile-first** *(Browse)*: As a user I want to access the board on my various devices to look up status (Responsive for mobile/tablet/desktop display, mouse/keyboard/touch input).
@@ -37,15 +39,19 @@ Make it simpler for more casual browsing and easy high-level overview but also d
 
 **Follow progress** *(Browse/Participate)*: As a user I want links to bug trackers and mailing lists to follow/participate in the discussion and development.
 
-**Browse by release (v3)** *(Browse)*: As a user I want see new features by browser version.
+### v2
 
-**Hot Features (v2)** *(Browse)*: As a user I want see which features are hot.
+**Hot Features** *(Browse)*: As a user I want see which features are hot.
 
-**Linkable (v2)** *(Browse)*: As a user I want to share a link to a specific feature and find it in a search engine.
+**Linkable** *(Browse)*: As a user I want to share a link to a specific feature and find it in a search engine.
 
-**Compatibility (v2)** *(Browse)*: As a user I want to see the standardization involvement/opinion and implementation status for other browsers/platforms.
+**Compatibility** *(Browse)*: As a user I want to see the standardization involvement/opinion and implementation status for other browsers/platforms.
 
-**Health Check (P2)** *(Maintain)*: As a maintainer I want to see which features need attention (see *Health Check*).
+### v3
+
+**Health Check** *(Maintain)*: As a maintainer I want to see which features need attention (see *Health Check*).
+
+**Browse by release** *(Browse)*: As a user I want see new features by browser version.
 
 ### Dependencies
 
