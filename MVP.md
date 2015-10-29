@@ -1,12 +1,4 @@
-## Summary
-
-The platform feature status board is a highly visible offline-first reference app that serves Web Developers as a hub to look up the status of proposed to implemented web features. The data will be maintained on Github by the Platform and WebAPI team.
-
-## Why
-
-Similar projects like [Can I use](http://caniuse.com/), [MDN Compatibility Tables](https://developer.mozilla.org/en-US/docs/MDN/Contribute/Structures/Compatibility_tables) focus only on shipping status and not standardization status. Each browser's status page has naturally more details about it's own APIs.
-
-Make it simpler for more casual browsing and easy high-level overview but also diving deep.
+Introduction: https://github.com/mozilla/platatus/blob/master/README.md
 
 ## Users
 
