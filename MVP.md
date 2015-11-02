@@ -7,7 +7,7 @@ Introduction: https://github.com/mozilla/platatus/blob/master/README.md
 - Casual browser that just want to see cross-browser status
 - Experienced developers that want more details
 
-**Platform/WebAPI team**: Maintain standards and roadmap status in one place.
+**Platform team**: Maintain standards and roadmap status in one place.
 
 ## Themes/Use Cases
 
@@ -47,7 +47,7 @@ Introduction: https://github.com/mozilla/platatus/blob/master/README.md
 
 ### Dependencies
 
-- Mozilla's **WebAPI** and **Platform** team & community will need to update the data as features evolve.
+- Mozilla's **Platform** team & community will need to update the data as features evolve.
 
 #### Health Check
 
